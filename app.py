@@ -23,10 +23,9 @@ st.set_page_config(
 def render_header() -> None:
     st.title("📄 PDF Summarizer")
     st.markdown(
-        "Upload a PDF and get a clean, AI-generated summary powered by "
-        "**Google Gemini** and **LangChain**. The document is split into "
-        "chunks, each chunk is summarized individually, and a final "
-        "comprehensive summary is generated from all the pieces."
+        "Upload a PDF to instantly generate a clean, comprehensive AI summary. "
+        "The document is processed in sections to capture key details "
+        "before synthesizing them into a final structured report."
     )
     st.divider()
 
